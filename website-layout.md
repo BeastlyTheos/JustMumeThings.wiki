@@ -1,4 +1,4 @@
-#website layout
+# website layout
 
 perhaps there will be a homepage showing info about recent logs, recent articles, and user notifications, but at first, the homepage will just be the log overview page
 
@@ -11,11 +11,11 @@ Every page will follow a global template which will include a header, navigation
 ### navmenu specification:
 ...
 
-###footer specification:
+### footer specification:
 ...
 
 
-##sections
+## sections
 There will be three sections of the site: user, logs, articles.
 
 ### user 
@@ -31,7 +31,7 @@ There will be three sections of the site: user, logs, articles.
 * page for a given log
 * page or modal to create/edit comment
 
-###articles
+### articles
 
 * article overview page, showing most recent, top voted, etc
 * search for article page
